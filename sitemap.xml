@@ -147,7 +147,7 @@
   </url>
   <url>
     <loc>https://tokyo357.com/guides/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-28</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
@@ -856,6 +856,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://tokyo357.com/guides/othello-nakawari-towa</loc>
+    <lastmod>2026-11-29</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://tokyo357.com/guides/othello-pass-rule</loc>
     <lastmod>2026-11-10</lastmod>
     <priority>0.7</priority>
@@ -1093,6 +1098,11 @@
   <url>
     <loc>https://tokyo357.com/guides/sagaseru-rokuon-ichiran-ni-denai</loc>
     <lastmod>2026-11-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tokyo357.com/guides/sagaseru-saisho-namae-jidou</loc>
+    <lastmod>2026-11-29</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1512,12 +1522,12 @@
   </url>
   <url>
     <loc>https://tokyo357.com/keseru/</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-10-29</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://tokyo357.com/keseru/check/</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-10-29</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -1527,7 +1537,7 @@
   </url>
   <url>
     <loc>https://tokyo357.com/reloban/practice/</loc>
-    <lastmod>2026-10-28</lastmod>
+    <lastmod>2026-10-29</lastmod>
     <priority>0.5</priority>
   </url>
   <url>

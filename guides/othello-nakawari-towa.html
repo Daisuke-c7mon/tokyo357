@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ja" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>オセロの「中割り」とは — 同じ番でも、どの石を取るかで有利不利が変わる ｜ 株式会社サウナ</title>
+<meta name="description" content="置ける場所が複数あるとき、どこに置くかで盤面の有利不利が変わります。盤の内側だけをひっくり返す「中割り」という考え方を説明します。">
+<link rel="canonical" href="https://tokyo357.com/guides/othello-nakawari-towa">
+<meta name="theme-color" content="#14100E">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="株式会社サウナ / Sauna Inc.">
+<meta property="og:title" content="オセロの「中割り」とは — 同じ番でも、どの石を取るかで有利不利が変わる">
+<meta property="og:description" content="置ける場所が複数あるとき、どこに置くかで盤面の有利不利が変わります。盤の内側だけをひっくり返す「中割り」という考え方を説明します。">
+<meta property="og:url" content="https://tokyo357.com/guides/othello-nakawari-towa">
+<meta property="og:image" content="https://tokyo357.com/assets/og/othello.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css?v=20260805">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "オセロの「中割り」とは — 同じ番でも、どの石を取るかで有利不利が変わる",
+  "description": "置ける場所が複数あるとき、どこに置くかで盤面の有利不利が変わります。盤の内側だけをひっくり返す「中割り」という考え方を説明します。",
+  "inLanguage": "ja",
+  "datePublished": "2026-11-29",
+  "dateModified": "2026-11-29",
+  "image": "https://tokyo357.com/assets/og/othello.png",
+  "mainEntityOfPage": "https://tokyo357.com/guides/othello-nakawari-towa",
+  "author": { "@type": "Organization", "name": "株式会社サウナ", "url": "https://tokyo357.com/" },
+  "publisher": { "@type": "Organization", "name": "株式会社サウナ", "url": "https://tokyo357.com/" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://tokyo357.com/" },
+    { "@type": "ListItem", "position": 2, "name": "解決のヒント", "item": "https://tokyo357.com/guides/" },
+    { "@type": "ListItem", "position": 3, "name": "オセロの「中割り」とは — 同じ番でも、どの石を取るかで有利不利が変わる" }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">本文へスキップ</a>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="/">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M7 20.5V13.5" stroke="#E4572E" stroke-width="2" stroke-linecap="square"/>
+        <path d="M12 20.5V8.5" stroke="#F2B544" stroke-width="2" stroke-linecap="square"/>
+        <path d="M17 20.5V16.5" stroke="#7FB0C0" stroke-width="2" stroke-linecap="square"/>
+        <path d="M7 10.2c0-2 2.4-2 2.4-4.1 0-1-.6-1.7-1.3-2.1" stroke="#E4572E" stroke-width="1.5" stroke-linecap="round"/>
+        <path d="M12 5.2c0-2 2.4-2 2.4-4.1" stroke="#F2B544" stroke-width="1.5" stroke-linecap="round" opacity=".75"/>
+        <path d="M17 13.2c0-2 2.4-2 2.4-4.1" stroke="#7FB0C0" stroke-width="1.5" stroke-linecap="round" opacity=".75"/>
+      </svg>
+      <b>SAUNA INC.</b>
+    </a>
+    <nav class="nav" aria-label="サイト内">
+      <a href="/apps/">アプリ</a>
+      <a href="/guides/">解決のヒント</a>
+      <a href="/#build" class="opt">事業</a>
+      <a href="/support">サポート</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="doc">
+  <div class="wrap">
+
+    <p class="crumb"><a href="/">ホーム</a><span>／</span><a href="/guides/">解決のヒント</a></p>
+
+    <div class="doc-head">
+      <p class="updated">2026-11-29 ／ ボードゲーム</p>
+      <h1>オセロの「中割り」とは — 同じ番でも、どの石を取るかで有利不利が変わる</h1>
+      <p class="lede">置ける場所が複数あるとき、どこに置くかによって盤面の有利不利は変わります。盤の内側だけをひっくり返す「中割り」という置き方の考え方を説明します。</p>
+    </div>
+
+    <div class="prose">
+
+
+      <div class="answer">
+        <p class="k">先に結論</p>
+        <p>「中割り」とは、<strong>盤の端や隅に近い石ではなく、周りをすでに石で囲まれた内側の石だけをひっくり返す置き方</strong>のことです。端や隅のラインまでひっくり返す手に比べて見た目は控えめですが、相手の置ける場所を狭めつつ自分の選択肢は広く残せるため、置ける場所が複数あるときの有力な選び方のひとつとされています。</p>
+      </div>
+
+      <h2>オセロは「取れる石の数」で選ぶゲームではない</h2>
+      <p><a href="/guides/othello-ishikazu-yuuri-tokakiranai">石の数が多い方が勝っているとは限らない</a>で説明したとおり、オセロは終局時の石の数で勝敗が決まるゲームですが、序盤・中盤に石を多く取ることを優先すると、自分の置ける場所を減らしてしまい、逆に不利になることがあります。「中割り」は、この「取りすぎない」という考え方を、実際にどこへ置くかという選び方に落とし込んだものです。</p>
+
+      <h2>端や隅までひっくり返す手と、内側だけひっくり返す手</h2>
+      <p>置ける場所が複数あるとき、同じ1手でもどこまでの石をひっくり返すかは置く場所によって変わります。盤の端や隅のラインぎりぎりまで相手の石をひっくり返す手は、見た目には石を多く取れますが、その分だけ相手に新しい置ける場所を作ってしまうことがあります。一方で、すでに自分や相手の石に囲まれた<strong>盤の内側の石だけをひっくり返す手</strong>は、取れる石の数こそ少なくても、盤面の外側の形を変えずに済みます。</p>
+
+      <h2>なぜ「内側だけ」が有利になりやすいのか</h2>
+      <p>盤の外側（端や隅に近い列）の形は、その後の数手の「置ける場所」に大きく影響します。外側の形をなるべく動かさずに内側だけで石を取れると、相手に新しい置ける場所を増やさずに済み、結果として自分の選択肢を保ちながら相手の選択肢を狙って絞ることにつながりやすくなります。盤面を見渡して置ける場所が複数あるときは、「どこまで取れるか」だけでなく「盤の外側の形をどれだけ変えずに済むか」も合わせて見る価値があります。</p>
+
+      <h2>毎回使える手というわけではない</h2>
+      <p>中割りができる場面は、盤面の形によって限られます。内側に相手の石が囲まれていない局面では、そもそも中割りという選択肢自体が存在しません。盤面ごとに置ける場所を一通り確認したうえで、その中に内側だけをひっくり返す手があれば候補に入れる、という使い方になります。</p>
+
+      <h2>アプリで試すなら</h2>
+      <p>ぱすてるオセロは<strong>打てるマスに印が出る</strong>ため、まずは置ける場所をすべて洗い出した上で、その中に盤の内側だけをひっくり返す手がないかを確認する練習に向いています。レベル1はランダムに打つ練習台なので、焦らず盤面全体を見渡す練習から始められます。レベルが上がるとCPUも深く読むようになるため、置き方の選び方自体が勝敗に直結しやすくなります。</p>
+
+      <h2>まとめ</h2>
+      <p>置ける場所が複数あるときは、取れる石の数の多さだけで選ばず、盤の外側の形をどれだけ変えずに済むかも確認してみてください。内側だけをひっくり返す「中割り」が使える局面では、見た目以上に有利な一手になることがあります。</p>
+
+
+    </div>
+
+    <section class="install">
+      <div>
+        <h2>ぱすてるオセロ</h2>
+        <p>レベル1〜10のCPUと対戦しながら、置ける場所の見つけ方や中割りの練習ができます。Lv1は必ず勝てる強さです。</p>
+        <p class="cmp-note">iOS 16+ ／ 無料</p>
+        <div class="actions">
+          <a class="btn" href="https://apps.apple.com/jp/app/id6793739141?ct=web_guide&amp;mt=8">App Store でダウンロード</a>
+          <a class="btn btn--ghost" href="/apps/othello">ぱすてるオセロについて読む</a>
+        </div>
+      </div>
+      <div class="install-qr">
+        <img src="/assets/qr/othello.png" width="290" height="290" alt="ぱすてるオセロ の App Store ページのQRコード" loading="lazy">
+        <span>スマートフォンの<br>カメラで読み取る</span>
+      </div>
+    </section>
+
+
+    <section class="related">
+      <h2>ほかにもつくっています</h2>
+      <p>どれも同じ考え方で、実際に困っている一点をひとつずつ潰しています。<a href="/apps/">アプリ一覧を見る</a></p>
+      <div class="related-grid">
+        <a class="related-card" href="/apps/kinshuwatch">
+          <img src="/assets/icons/kinshuwatch.png" width="512" height="512" alt="" loading="lazy">
+          <div>
+            <b>禁酒ウォッチ</b>
+            <span>飲んでいない時間を本数・金額・カロリーに換算する禁酒記録。</span>
+            <em>買い切り 100円・配信中</em>
+          </div>
+        </a>
+        <a class="related-card" href="/apps/tsuzukutodo">
+          <img src="/assets/icons/tsuzukutodo.png" width="512" height="512" alt="" loading="lazy">
+          <div>
+            <b>つづくToDo</b>
+            <span>上限のないタスク、取り消せる記録、あとから付けられる日。</span>
+            <em>買い切り 120円・配信中</em>
+          </div>
+        </a>
+        <a class="related-card" href="/apps/sagaseru">
+          <img src="/assets/icons/sagaseru.png" width="512" height="512" alt="" loading="lazy">
+          <div>
+            <b>サガセル録音</b>
+            <span>文字起こしの1文をタップすると音声がその瞬間まで飛ぶボイスメモ。</span>
+            <em>買い切り 120円・配信中</em>
+          </div>
+        </a>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <p class="foot-addr">
+        <b>SAUNA INC.</b>
+        株式会社サウナ<br>
+        〒105-0013 東京都港区浜松町2-2-15<br>
+        浜松町ダイヤビル2F<br>
+        yamaguchi@tokyo357.com
+      </p>
+      <nav class="foot-nav" aria-label="フッター">
+        <a href="/">ホーム</a>
+        <a href="/apps/">アプリ一覧</a>
+        <a href="/guides/">解決のヒント</a>
+        <a href="/apps/shizukatl">しずかTL for X</a>
+        <a href="/apps/sukemaru">透けマル</a>
+        <a href="/apps/kaeseru">カエセル</a>
+        <a href="/apps/sagaseru">サガセル録音</a>
+        <a href="/apps/hitoriinvoice">ひとり請求書</a>
+        <a href="/apps/tsuzukutodo">つづくToDo</a>
+        <a href="/apps/shimekiri">シメキリ逆算</a>
+        <a href="/apps/kinshuwatch">禁酒ウォッチ</a>
+        <a href="/apps/kigyouojisan">起業おじさん</a>
+        <a href="/apps/othello">ぱすてるオセロ</a>
+        <a href="/apps/dandorirecipe">だんどりレシピ</a>
+        <a href="/apps/hanalog">ハナログ</a>
+        <a href="/apps/oboerukakeibo">オボエル家計簿</a>
+        <a href="/apps/magedori">マゲドリ</a>
+        <a href="/apps/negotouranai">ねごと占い</a>
+        <a href="/apps/repodasu">レポダス</a>
+        <a href="/apps/naraseru">ナラセル</a>
+        <a href="/apps/musuberu">ムスベル</a>
+        <a href="/apps/kagikake">カギカケ</a>
+        <a href="/apps/itpassport">ITパスポート 過去問900 一問一答</a>
+        <a href="/apps/fe">基本情報技術者 過去問 科目A・B</a>
+        <a href="/apps/ap">応用情報 科目A・午前 過去問 全問解説</a>
+        <a href="/apps/parkshiori">パークしおり</a>
+        <a href="/apps/shifpon">シフポン</a>
+        <a href="/apps/reloban">リロ番</a>
+        <a href="/apps/flickey">FLICKEY</a>
+        <a href="/apps/postock">Postock</a>
+        <a href="/support">サポート</a>
+        <a href="/privacy">プライバシーポリシー</a>
+        <a href="/terms">利用規約</a>
+      </nav>
+    </div>
+    <div class="foot-base">
+      <span>© 2020–2026 SAUNA INC.</span>
+      <span>TOKYO357.COM</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
