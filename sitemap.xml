@@ -147,7 +147,7 @@
   </url>
   <url>
     <loc>https://tokyo357.com/guides/</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
@@ -173,6 +173,11 @@
   <url>
     <loc>https://tokyo357.com/guides/danboru-himo-jujishibari</loc>
     <lastmod>2026-11-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tokyo357.com/guides/dandorirecipe-ipad-yokomuki</loc>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -668,6 +673,11 @@
   <url>
     <loc>https://tokyo357.com/guides/naraseru-pitch-key-chigai</loc>
     <lastmod>2026-11-10</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://tokyo357.com/guides/naraseru-rokuon-20byou-seigen</loc>
+    <lastmod>2026-12-01</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -1532,12 +1542,12 @@
   </url>
   <url>
     <loc>https://tokyo357.com/keseru/</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://tokyo357.com/keseru/check/</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
@@ -1547,7 +1557,7 @@
   </url>
   <url>
     <loc>https://tokyo357.com/reloban/practice/</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <priority>0.5</priority>
   </url>
   <url>
