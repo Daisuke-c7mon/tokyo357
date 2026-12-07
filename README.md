@@ -459,12 +459,20 @@ grep -rho 'style\.css?v=[0-9]*' --include='*.html' . | sort -u   # 1種類だけ
 
 ## CSPのハッシュ更新
 
-`netlify.toml` の `Content-Security-Policy` は、ページ内のインラインscriptをハッシュで許可している。
+`netlify.toml` の `Content-Security-Policy` は、ページ内の**実行される**インラインscriptをハッシュで許可している。
+
+> **JSON-LD（`<script type="application/ld+json">`）のハッシュは絶対に入れないこと。**
+> JSON-LD はブラウザが実行しないデータなので CSP の `script-src` の対象外で、ハッシュは不要。
+> 以前は JSON-LD も含めて全件入れていたが、記事を足すたびに4件ずつ増え、
+> **2026-12-07 に579件（CSPヘッダー約32KB）に達してNetlifyがヘッダーを返せなくなり、サイト全体が502になった。**
+> 現在の対象は `go/*.html` のリダイレクト用scriptなど8件だけ。記事を追加しても通常は**再計算不要**。
+> 実行されるインラインscriptを新しく足したときだけ、下のスクリプトで再計算する。
+
 対象ファイルを手でリストアップする方式（`files = [...]` を手で列挙するやり方）は、
 新しいサブディレクトリやページ種別が増えるたびに漏れる事故を**2026-09-29・10-08・10-10・10-12・10-16と5回起こしている**
 （直近は `go/*.html` の素の `<script>location.replace(...)</script>`、A8のアフィリエイト導線そのものが欠落する）。
 手で列挙する方式はもう使わないこと。下のスクリプトのように**リポジトリ全体を `rglob` で走査し、
-`src=` を持たない `<script ...>` をすべて対象にする**（JSON-LDかどうかを問わない）方式に統一した。
+`src=` を持たず、JSON-LD でもない `<script ...>` をすべて対象にする**方式に統一した。
 これなら新しいディレクトリやページ種別が増えても自動的に対象へ入る。
 
 ```bash
@@ -480,6 +488,8 @@ for p in sorted(pathlib.Path('.').rglob('*.html')):
     for m in script_re.finditer(text):
         if 'src=' in m.group('attrs'):
             continue  # 外部スクリプトはハッシュ不要（'self' で許可済み）
+        if 'application/ld+json' in m.group('attrs'):
+            continue  # JSON-LD は実行されないので不要（入れるとヘッダーが肥大化して502になる）
         content = m.group('content')
         hashes.add("'sha256-" + base64.b64encode(hashlib.sha256(content.encode()).digest()).decode() + "'")
 
