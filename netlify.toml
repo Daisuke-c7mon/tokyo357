@@ -2106,6 +2106,18 @@
   status = 301
   force = true
 
+[[redirects]]
+  from = "/guides/kagikake-shashin-apuri-e-modosu.html"
+  to = "/guides/kagikake-shashin-apuri-e-modosu"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/guides/musuberu-otokomusubi-towa.html"
+  to = "/guides/musuberu-otokomusubi-towa"
+  status = 301
+  force = true
+
 [[headers]]
   for = "/*"
   [headers.values]
