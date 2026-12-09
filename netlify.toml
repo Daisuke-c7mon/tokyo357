@@ -2118,6 +2118,18 @@
   status = 301
   force = true
 
+[[redirects]]
+  from = "/guides/musuberu-jizai-musubi-shikumi.html"
+  to = "/guides/musuberu-jizai-musubi-shikumi"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/guides/musuberu-hibari-musubi-towa.html"
+  to = "/guides/musuberu-hibari-musubi-towa"
+  status = 301
+  force = true
+
 [[headers]]
   for = "/*"
   [headers.values]
