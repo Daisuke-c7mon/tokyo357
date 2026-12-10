@@ -2130,6 +2130,18 @@
   status = 301
   force = true
 
+[[redirects]]
+  from = "/guides/dandorirecipe-kishuhenkou-hikitsugi.html"
+  to = "/guides/dandorirecipe-kishuhenkou-hikitsugi"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/guides/naraseru-kishuhenkou-hikitsugi.html"
+  to = "/guides/naraseru-kishuhenkou-hikitsugi"
+  status = 301
+  force = true
+
 [[headers]]
   for = "/*"
   [headers.values]
