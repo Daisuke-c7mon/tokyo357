@@ -2142,6 +2142,18 @@
   status = 301
   force = true
 
+[[redirects]]
+  from = "/guides/sagaseru-riyoujoukyou-nani-okuru.html"
+  to = "/guides/sagaseru-riyoujoukyou-nani-okuru"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/guides/shizukatl-account-anzen.html"
+  to = "/guides/shizukatl-account-anzen"
+  status = 301
+  force = true
+
 [[headers]]
   for = "/*"
   [headers.values]
