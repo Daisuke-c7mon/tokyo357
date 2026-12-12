@@ -2154,6 +2154,18 @@
   status = 301
   force = true
 
+[[redirects]]
+  from = "/guides/magedori-riyoujoukyou-nani-okuru.html"
+  to = "/guides/magedori-riyoujoukyou-nani-okuru"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/guides/negoto-yomitoki-ataru-ka.html"
+  to = "/guides/negoto-yomitoki-ataru-ka"
+  status = 301
+  force = true
+
 [[headers]]
   for = "/*"
   [headers.values]
