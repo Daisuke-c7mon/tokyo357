@@ -2166,6 +2166,12 @@
   status = 301
   force = true
 
+[[redirects]]
+  from = "/guides/sukemaru-rupe-yubi-kakureru.html"
+  to = "/guides/sukemaru-rupe-yubi-kakureru"
+  status = 301
+  force = true
+
 [[headers]]
   for = "/*"
   [headers.values]
