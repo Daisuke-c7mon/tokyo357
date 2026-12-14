@@ -2172,6 +2172,18 @@
   status = 301
   force = true
 
+[[redirects]]
+  from = "/guides/repodasu-denpa-nai-genba.html"
+  to = "/guides/repodasu-denpa-nai-genba"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/guides/kaigyou-kyoka-todokede-gyoshu-kakunin.html"
+  to = "/guides/kaigyou-kyoka-todokede-gyoshu-kakunin"
+  status = 301
+  force = true
+
 [[headers]]
   for = "/*"
   [headers.values]
