@@ -2184,6 +2184,18 @@
   status = 301
   force = true
 
+[[redirects]]
+  from = "/guides/othello-aite-no-chakushu-herasu.html"
+  to = "/guides/othello-aite-no-chakushu-herasu"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/guides/shimekiri-riyoujoukyou-nani-okuru.html"
+  to = "/guides/shimekiri-riyoujoukyou-nani-okuru"
+  status = 301
+  force = true
+
 [[headers]]
   for = "/*"
   [headers.values]
