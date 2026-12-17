@@ -2196,6 +2196,30 @@
   status = 301
   force = true
 
+[[redirects]]
+  from = "/guides/mitsumorisho-yuukoukigen.html"
+  to = "/guides/mitsumorisho-yuukoukigen"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/guides/danshin-kinri-uwanose.html"
+  to = "/guides/danshin-kinri-uwanose"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/guides/kinshuwatch-riyoujoukyou-nani-okuru.html"
+  to = "/guides/kinshuwatch-riyoujoukyou-nani-okuru"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/guides/tsuzukutodo-riyoujoukyou-nani-okuru.html"
+  to = "/guides/tsuzukutodo-riyoujoukyou-nani-okuru"
+  status = 301
+  force = true
+
 [[headers]]
   for = "/*"
   [headers.values]
