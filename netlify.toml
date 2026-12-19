@@ -2232,6 +2232,18 @@
   status = 301
   force = true
 
+[[redirects]]
+  from = "/guides/parkshiori-riyoujoukyou-nani-okuru.html"
+  to = "/guides/parkshiori-riyoujoukyou-nani-okuru"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/guides/parkshiori-nankaime-norikata-towazu.html"
+  to = "/guides/parkshiori-nankaime-norikata-towazu"
+  status = 301
+  force = true
+
 [[headers]]
   for = "/*"
   [headers.values]
