@@ -2244,6 +2244,30 @@
   status = 301
   force = true
 
+[[redirects]]
+  from = "/guides/negotouranai-riyoujoukyou-nani-okuru.html"
+  to = "/guides/negotouranai-riyoujoukyou-nani-okuru"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/guides/repodasu-riyoujoukyou-nani-okuru.html"
+  to = "/guides/repodasu-riyoujoukyou-nani-okuru"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/guides/dandorirecipe-riyoujoukyou-mo-okuranai.html"
+  to = "/guides/dandorirecipe-riyoujoukyou-mo-okuranai"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/guides/naraseru-rokuon-mae-count-towa.html"
+  to = "/guides/naraseru-rokuon-mae-count-towa"
+  status = 301
+  force = true
+
 [[headers]]
   for = "/*"
   [headers.values]
