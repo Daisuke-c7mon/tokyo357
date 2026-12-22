@@ -2268,6 +2268,18 @@
   status = 301
   force = true
 
+[[redirects]]
+  from = "/guides/sagaseru-mitsumi-mojiokoshi-matomete.html"
+  to = "/guides/sagaseru-mitsumi-mojiokoshi-matomete"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/guides/shizukatl-kobetsu-switch-kumiawase.html"
+  to = "/guides/shizukatl-kobetsu-switch-kumiawase"
+  status = 301
+  force = true
+
 [[headers]]
   for = "/*"
   [headers.values]
