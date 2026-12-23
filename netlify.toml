@@ -2280,6 +2280,18 @@
   status = 301
   force = true
 
+[[redirects]]
+  from = "/guides/magedori-ruiseki-sunpou-kijun.html"
+  to = "/guides/magedori-ruiseki-sunpou-kijun"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/guides/othello-tsushin-nashi-kinaimode.html"
+  to = "/guides/othello-tsushin-nashi-kinaimode"
+  status = 301
+  force = true
+
 [[headers]]
   for = "/*"
   [headers.values]

@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="ja" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>電線管の曲げ位置を「管端からの累積距離」で出す理由 ｜ 株式会社サウナ</title>
+<meta name="description" content="複数箇所を曲げるとき、前の曲げ位置から次の曲げ位置までを測って足していく方法と、管端という一点を基準に毎回測り直す方法では、同じ巻き尺を使っても仕上がりの誤差の出方が変わります。マゲドリが罫書き位置を管端からの累積距離で出す理由を説明します。">
+<link rel="canonical" href="https://tokyo357.com/guides/magedori-ruiseki-sunpou-kijun">
+<meta name="theme-color" content="#14100E">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="株式会社サウナ / Sauna Inc.">
+<meta property="og:title" content="電線管の曲げ位置を「管端からの累積距離」で出す理由">
+<meta property="og:description" content="区間ごとに測って足していく方法は、1箇所ごとの誤差が後の箇所に積み重なります。管端という一点を基準に毎回測り直す方法なら、誤差は伝わりません。">
+<meta property="og:url" content="https://tokyo357.com/guides/magedori-ruiseki-sunpou-kijun">
+<meta property="og:image" content="https://tokyo357.com/assets/og/magedori.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/style.css?v=20260805">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "電線管の曲げ位置を「管端からの累積距離」で出す理由",
+  "description": "区間ごとに測って足していく方法と、管端という一点を基準に毎回測り直す方法では、同じ巻き尺を使っても仕上がりの誤差の出方が変わります。",
+  "inLanguage": "ja",
+  "datePublished": "2026-12-23",
+  "dateModified": "2026-12-23",
+  "image": "https://tokyo357.com/assets/og/magedori.png",
+  "mainEntityOfPage": "https://tokyo357.com/guides/magedori-ruiseki-sunpou-kijun",
+  "author": { "@type": "Organization", "name": "株式会社サウナ", "url": "https://tokyo357.com/" },
+  "publisher": { "@type": "Organization", "name": "株式会社サウナ", "url": "https://tokyo357.com/" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    { "@type": "ListItem", "position": 1, "name": "ホーム", "item": "https://tokyo357.com/" },
+    { "@type": "ListItem", "position": 2, "name": "解決のヒント", "item": "https://tokyo357.com/guides/" },
+    { "@type": "ListItem", "position": 3, "name": "電線管の曲げ位置を「管端からの累積距離」で出す理由" }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">本文へスキップ</a>
+
+<header class="site-head">
+  <div class="wrap">
+    <a class="brand" href="/">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+        <path d="M7 20.5V13.5" stroke="#E4572E" stroke-width="2" stroke-linecap="square"/>
+        <path d="M12 20.5V8.5" stroke="#F2B544" stroke-width="2" stroke-linecap="square"/>
+        <path d="M17 20.5V16.5" stroke="#7FB0C0" stroke-width="2" stroke-linecap="square"/>
+        <path d="M7 10.2c0-2 2.4-2 2.4-4.1 0-1-.6-1.7-1.3-2.1" stroke="#E4572E" stroke-width="1.5" stroke-linecap="round"/>
+        <path d="M12 5.2c0-2 2.4-2 2.4-4.1" stroke="#F2B544" stroke-width="1.5" stroke-linecap="round" opacity=".75"/>
+        <path d="M17 13.2c0-2 2.4-2 2.4-4.1" stroke="#7FB0C0" stroke-width="1.5" stroke-linecap="round" opacity=".75"/>
+      </svg>
+      <b>SAUNA INC.</b>
+    </a>
+    <nav class="nav" aria-label="サイト内">
+      <a href="/apps/">アプリ</a>
+      <a href="/guides/">解決のヒント</a>
+      <a href="/#build" class="opt">事業</a>
+      <a href="/support">サポート</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="doc">
+  <div class="wrap">
+
+    <p class="crumb"><a href="/">ホーム</a><span>／</span><a href="/guides/">解決のヒント</a></p>
+
+    <div class="doc-head">
+      <p class="updated">2026-12-23 ／ 仕事の道具</p>
+      <h1>電線管の曲げ位置を、なぜ「管端からの累積距離」で出すのか</h1>
+      <p class="lede">1本の管に曲げ箇所が2つ、3つとあるとき、測り方には2通りあります。前の曲げ位置から次の曲げ位置までの距離を測って足していく方法と、管端という一点を基準に、どの曲げ位置も毎回そこから測り直す方法です。同じ精度の巻き尺を使っても、仕上がりの誤差の出方はこの2つで変わります。</p>
+    </div>
+
+    <div class="prose">
+
+      <div class="answer">
+        <p class="k">先に結論</p>
+        <p>区間ごとに測って積み上げる方法（直列的な測り方）は、<strong>1箇所の読み取り誤差が、後ろの箇所すべてに積み重なっていきます。</strong>管端という一点を基準にして、どの曲げ位置も毎回そこから測り直す方法（一点基準の測り方）なら、<strong>ある箇所でのズレが、別の箇所の位置には伝わりません。</strong>マゲドリが罫書き位置を常に管端からの累積距離で出しているのは、この違いによるものです。</p>
+      </div>
+
+      <h2>2つの測り方の違い</h2>
+      <p><strong>直列的な測り方</strong>は、曲げ点1までの距離を測り、そこから曲げ点2までの距離を測って足す、という測り方です。巻き尺の読み取り、印の太さ、現物の個体差といった小さなズレは毎回必ず生まれますが、この方法では<strong>そのズレが次の箇所の起点に持ち越され、箇所が増えるほど誤差が積み上がっていきます。</strong></p>
+      <p><strong>一点基準の測り方</strong>は、管端を0として、曲げ点1も曲げ点2も、それぞれ管端から直接測り直す方法です。ある箇所を測るときの小さなズレは、その箇所だけの話で終わり、<strong>次の箇所の位置決めには影響しません。</strong></p>
+
+      <h2>製図の分野にも同じ考え方がある</h2>
+      <p>これは電線管に限った話ではなく、機械製図の寸法記入にも対応する考え方があります。寸法を直列につないでいく記入方法は、個々の寸法の誤差が積み重なってもよい場合に使うとされ、逆に<strong>個々の寸法の誤差を積み重ねたくない場合は、基準となる一点（または一面）をそろえて、そこから各寸法を記入する</strong>という整理がされています。管に印を付ける作業も、本質的には同じ「基準をどこに置くか」の選択です。</p>
+
+      <h2>曲げ箇所が増える現場ほど差が出る</h2>
+      <p>1箇所だけの90°曲げなら、測り方の違いが仕上がりに与える影響はわずかです。差が出てくるのは、<a href="/guides/densenkan-saddle-offset-chigai">サドル曲げ</a>や複数回のオフセット曲げのように、<strong>1本の管に曲げ点が3つ、4つと増えていく場面</strong>です。直列的な測り方では、最初の箇所で生まれた小さなズレが最後の箇所まで持ち越され、現物合わせで微調整が必要になることがあります。</p>
+
+      <h2>マゲドリでの扱い</h2>
+      <p>マゲドリは、測定の基準（背・芯・内）を選んで図で示したうえで、<strong>罫書き位置をすべて管端からの累積距離で提示</strong>します。曲げ点が複数あっても、それぞれの位置は管端という同じ一点から出された値なので、どこか1箇所を付け間違えても、他の箇所の位置決めには影響しません。現物に印を付けるときは、前に付けた印からではなく、<strong>毎回、管端から測り直す</strong>ことで、この利点をそのまま活かせます。</p>
+
+      <h2>こんなときに意識する</h2>
+      <ul>
+        <li>1本の管に曲げ点が3つ以上ある場合</li>
+        <li>長さのある管で、管端から離れた位置を曲げる場合</li>
+        <li>複数人で作業を分担し、途中から印を付け足す場合</li>
+      </ul>
+      <p>いずれも、前の印を基準にせず、<strong>管端という共通の一点から測り直す</strong>のが安全です。</p>
+
+    </div>
+
+    <section class="install">
+      <div>
+        <h2>マゲドリ</h2>
+        <p>オフセットもサドルも、キック付き90°も、罫書き位置を管端からの距離で出します。</p>
+        <p class="cmp-note">iOS 17+ ／ 買い切り 120円</p>
+        <div class="actions">
+          <a class="btn" href="https://apps.apple.com/jp/app/id6798952257?ct=web_guide&amp;mt=8">App Store でダウンロード</a>
+          <a class="btn btn--ghost" href="/apps/magedori">マゲドリについて読む</a>
+        </div>
+      </div>
+      <div class="install-qr">
+        <img src="/assets/qr/magedori.png" width="290" height="290" alt="マゲドリ の App Store ページのQRコード" loading="lazy">
+        <span>スマートフォンの<br>カメラで読み取る</span>
+      </div>
+    </section>
+
+    <section class="related">
+      <h2>ほかにもつくっています</h2>
+      <p>どれも同じ考え方で、実際に困っている一点をひとつずつ潰しています。<a href="/apps/">アプリ一覧を見る</a></p>
+      <div class="related-grid">
+        <a class="related-card" href="/apps/repodasu">
+          <img src="/assets/icons/repodasu.png" width="512" height="512" alt="" loading="lazy">
+          <div>
+            <b>レポダス</b>
+            <span>現場の指摘写真から、是正報告書をその場で組み立てる。</span>
+            <em>買い切り 120円・配信中</em>
+          </div>
+        </a>
+        <a class="related-card" href="/apps/kigyouojisan">
+          <img src="/assets/icons/kigyouojisan.png" width="512" height="512" alt="" loading="lazy">
+          <div>
+            <b>起業おじさん</b>
+            <span>個人事業主・法人の開業に必要な手続きをチェックリストで進める。</span>
+            <em>無料・配信中</em>
+          </div>
+        </a>
+        <a class="related-card" href="/apps/tsuzukutodo">
+          <img src="/assets/icons/tsuzukutodo.png" width="512" height="512" alt="" loading="lazy">
+          <div>
+            <b>つづくToDo</b>
+            <span>やることを並べ、終わったら右スワイプで消す。履歴は端末内に残る。</span>
+            <em>買い切り 120円・配信中</em>
+          </div>
+        </a>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <p class="foot-addr">
+        <b>SAUNA INC.</b>
+        株式会社サウナ<br>
+        〒105-0013 東京都港区浜松町2-2-15<br>
+        浜松町ダイヤビル2F<br>
+        yamaguchi@tokyo357.com
+      </p>
+      <nav class="foot-nav" aria-label="フッター">
+        <a href="/">ホーム</a>
+        <a href="/apps/">アプリ一覧</a>
+        <a href="/guides/">解決のヒント</a>
+        <a href="/apps/shizukatl">しずかTL for X</a>
+        <a href="/apps/sukemaru">透けマル</a>
+        <a href="/apps/kaeseru">カエセル</a>
+        <a href="/apps/sagaseru">サガセル録音</a>
+        <a href="/apps/hitoriinvoice">ひとり請求書</a>
+        <a href="/apps/tsuzukutodo">つづくToDo</a>
+        <a href="/apps/shimekiri">シメキリ逆算</a>
+        <a href="/apps/kinshuwatch">禁酒ウォッチ</a>
+        <a href="/apps/kigyouojisan">起業おじさん</a>
+        <a href="/apps/othello">ぱすてるオセロ</a>
+        <a href="/apps/dandorirecipe">だんどりレシピ</a>
+        <a href="/apps/hanalog">ハナログ</a>
+        <a href="/apps/oboerukakeibo">オボエル家計簿</a>
+        <a href="/apps/magedori">マゲドリ</a>
+        <a href="/apps/negotouranai">ねごと占い</a>
+        <a href="/apps/repodasu">レポダス</a>
+        <a href="/apps/naraseru">ナラセル</a>
+        <a href="/apps/musuberu">ムスベル</a>
+        <a href="/apps/kagikake">カギカケ</a>
+        <a href="/apps/itpassport">ITパスポート 過去問900 一問一答</a>
+        <a href="/apps/fe">基本情報技術者 過去問 科目A・B</a>
+        <a href="/apps/ap">応用情報 科目A・午前 過去問 全問解説</a>
+        <a href="/apps/parkshiori">パークしおり</a>
+        <a href="/apps/shifpon">シフポン</a>
+        <a href="/apps/reloban">リロ番</a>
+        <a href="/apps/flickey">FLICKEY</a>
+        <a href="/apps/postock">Postock</a>
+        <a href="/support">サポート</a>
+        <a href="/privacy">プライバシーポリシー</a>
+        <a href="/terms">利用規約</a>
+      </nav>
+    </div>
+    <div class="foot-base">
+      <span>© 2020–2026 SAUNA INC.</span>
+      <span>TOKYO357.COM</span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
