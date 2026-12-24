@@ -2292,6 +2292,12 @@
   status = 301
   force = true
 
+[[redirects]]
+  from = "/guides/naraseru-bluetooth-saisei-okure.html"
+  to = "/guides/naraseru-bluetooth-saisei-okure"
+  status = 301
+  force = true
+
 [[headers]]
   for = "/*"
   [headers.values]
