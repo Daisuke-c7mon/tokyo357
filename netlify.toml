@@ -2298,6 +2298,18 @@
   status = 301
   force = true
 
+[[redirects]]
+  from = "/guides/sukemaru-riyoujoukyou-nani-okuru.html"
+  to = "/guides/sukemaru-riyoujoukyou-nani-okuru"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/guides/kaeseru-riyoujoukyou-nani-okuru.html"
+  to = "/guides/kaeseru-riyoujoukyou-nani-okuru"
+  status = 301
+  force = true
+
 [[headers]]
   for = "/*"
   [headers.values]
