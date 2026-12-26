@@ -2310,6 +2310,18 @@
   status = 301
   force = true
 
+[[redirects]]
+  from = "/guides/seikyusho-csv-kakuteishinkoku.html"
+  to = "/guides/seikyusho-csv-kakuteishinkoku"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/guides/tsuzukutodo-hyouji-gengo-kirikae.html"
+  to = "/guides/tsuzukutodo-hyouji-gengo-kirikae"
+  status = 301
+  force = true
+
 [[headers]]
   for = "/*"
   [headers.values]

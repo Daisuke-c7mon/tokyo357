@@ -1314,6 +1314,14 @@ GUIDES = [
          title="カエセルが送る「匿名の利用状況」とは何か — 借入額・金利は送っていない",
          lead="住宅ローンの金額を扱うアプリだからこそ気になる「利用状況を送る（匿名）」の内容。送っているものと、借入額・金利・期間・プラン名など送っていないものを分けて説明します。",
          app="kaeseru"),
+    dict(slug="seikyusho-csv-kakuteishinkoku", topic="仕事の道具", date="2026-12-26",
+         title="ひとり請求書のCSV書き出しは、確定申告の集計にどう使うか",
+         lead="確定申告の時期になると、1年分の請求書をまとめて集計する作業が発生します。ひとり請求書のCSV書き出しで何ができて、何は代わりにならないのかを説明します。",
+         app="hitoriinvoice"),
+    dict(slug="tsuzukutodo-hyouji-gengo-kirikae", topic="毎日の記録", date="2026-12-26",
+         title="つづくToDoの表示言語を、端末全体の設定を変えずに切り替える",
+         lead="つづくToDoは21の言語に対応しています。iPhone・iPadの言語設定を丸ごと変えなくても、このアプリだけ表示言語を変える方法を説明します。",
+         app="tsuzukutodo"),
 ]
 
 
