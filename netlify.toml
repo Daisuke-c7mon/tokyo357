@@ -2322,6 +2322,18 @@
   status = 301
   force = true
 
+[[redirects]]
+  from = "/guides/shimekiri-kyoubun-dake-mieru-riyuu.html"
+  to = "/guides/shimekiri-kyoubun-dake-mieru-riyuu"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/guides/kinshuwatch-kiroku-dake-kawaru-riyuu.html"
+  to = "/guides/kinshuwatch-kiroku-dake-kawaru-riyuu"
+  status = 301
+  force = true
+
 [[headers]]
   for = "/*"
   [headers.values]
