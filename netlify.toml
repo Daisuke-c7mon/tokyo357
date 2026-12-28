@@ -2334,6 +2334,18 @@
   status = 301
   force = true
 
+[[redirects]]
+  from = "/guides/negoto-yomitoki-moto-hatsugen-chigau.html"
+  to = "/guides/negoto-yomitoki-moto-hatsugen-chigau"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/guides/kakaku-kimekata-kojin-jigyou.html"
+  to = "/guides/kakaku-kimekata-kojin-jigyou"
+  status = 301
+  force = true
+
 [[headers]]
   for = "/*"
   [headers.values]
