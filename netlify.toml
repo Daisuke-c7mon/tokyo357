@@ -2346,6 +2346,18 @@
   status = 301
   force = true
 
+[[redirects]]
+  from = "/guides/musuberu-futamusubi-towa.html"
+  to = "/guides/musuberu-futamusubi-towa"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/guides/sagaseru-skip-seekbar-tsukaiwake.html"
+  to = "/guides/sagaseru-skip-seekbar-tsukaiwake"
+  status = 301
+  force = true
+
 [[headers]]
   for = "/*"
   [headers.values]
