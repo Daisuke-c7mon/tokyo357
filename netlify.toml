@@ -2358,6 +2358,18 @@
   status = 301
   force = true
 
+[[redirects]]
+  from = "/guides/kagikake-faceid-passcode-kirikae.html"
+  to = "/guides/kagikake-faceid-passcode-kirikae"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/guides/parkshiori-notta-mita-tabeta-chigai.html"
+  to = "/guides/parkshiori-notta-mita-tabeta-chigai"
+  status = 301
+  force = true
+
 [[headers]]
   for = "/*"
   [headers.values]
