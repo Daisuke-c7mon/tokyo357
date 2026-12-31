@@ -2370,6 +2370,18 @@
   status = 301
   force = true
 
+[[redirects]]
+  from = "/guides/repodasu-hajimete-sample-houkokusho.html"
+  to = "/guides/repodasu-hajimete-sample-houkokusho"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/guides/dandorirecipe-ninzuu-kyuuhen-shokujikai.html"
+  to = "/guides/dandorirecipe-ninzuu-kyuuhen-shokujikai"
+  status = 301
+  force = true
+
 [[headers]]
   for = "/*"
   [headers.values]
