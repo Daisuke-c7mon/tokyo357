@@ -2382,6 +2382,18 @@
   status = 301
   force = true
 
+[[redirects]]
+  from = "/guides/magedori-mage-kakudo-to-shiagari-kakudo.html"
+  to = "/guides/magedori-mage-kakudo-to-shiagari-kakudo"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/guides/othello-name-reversi-chigai.html"
+  to = "/guides/othello-name-reversi-chigai"
+  status = 301
+  force = true
+
 [[headers]]
   for = "/*"
   [headers.values]
