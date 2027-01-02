@@ -2394,6 +2394,18 @@
   status = 301
   force = true
 
+[[redirects]]
+  from = "/guides/shizukatl-ios262-onoff-kakunin.html"
+  to = "/guides/shizukatl-ios262-onoff-kakunin"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/guides/naraseru-trim-handle-pinch-chigai.html"
+  to = "/guides/naraseru-trim-handle-pinch-chigai"
+  status = 301
+  force = true
+
 [[headers]]
   for = "/*"
   [headers.values]
